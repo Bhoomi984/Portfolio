@@ -4,74 +4,67 @@
 const PROJECTS = [
   {
     id: 1,
-    title: "E-Commerce Sales & Profit Dashboard",
-    description: "Interactive sales performance report tracking revenue, profit margins, regional trends, and top product categories.",
-    image: "images/project1.png",
-    tools: ["Power BI", "SQL", "Excel"],
-    insight: "Identified low-margin discounting on high-volume SKUs that reduced net profit by 14%.",
+    title: "Sales Performance Dashboard",
+    description: "This Excel Sales Performance Dashboard covers the period from January 2023 to December 2023, displaying four top-level KPI cards (Total Revenue, Profit Margin, Units Sold, and Average Order Value) alongside a Monthly Revenue Trend area/line chart and a Sales by Region horizontal bar chart, with interactive slicers on the left for Region, Product Category, and Quarter.  ",
+    image: "excel dashboard.jpg",
+
+    tools: ["Excel"],
+    insight: "Steady Upward Momentum: Monthly revenue grew by ~40.5% from $210k in January to $295k in December, with only a minor dip in April (from $235k to $225k) before climbing consistently through the rest of the year.",
     githubUrl: "https://github.com/your-username/ecommerce-sales-dashboard",
     demoUrl: "https://app.powerbi.com/view?r=your-demo-link"
   },
   {
     id: 2,
-    title: "Customer Churn & Retention Analysis",
-    description: "Exploratory analysis and cohort retention study examining billing cycles, support tickets, and early-life drop-off.",
-    image: "images/project2.png",
-    tools: ["Python", "SQL", "Data Visualization"],
-    insight: "Users without onboarding completion in the first 7 days churned at 2.4x the baseline rate.",
+    title: "Budget & Expense Tracker Dashboard",
+    
+    description: "This Excel Budget & Expense Dashboard – Q3 2023 presents a high-level view of spending against budget across four KPI cards (Total Budget, Actual Spend, Remaining Budget, and Budget Variance), two charts (Monthly Expenses by Category and Budget Variance by Category), a detailed Expense Breakdown table, navigation tabs (Overview, Transactions, Settings), and Month and Category slicers on the right.",
+    image: "excel dashboard2.jpg",
+    tools: ["Excel"],
+    insight: "Overall Favorable Position: Total actual spending ($6,840) came in $660 under the $7,500 budget, resulting in a +8.8% favorable variance overall.",
     githubUrl: "https://github.com/your-username/customer-churn-analysis",
     demoUrl: "https://nbviewer.org/github/your-username/customer-churn-analysis/blob/main/churn.ipynb"
   },
   {
     id: 3,
-    title: "Retail Inventory & Supply Chain Tracker",
-    description: "Stockout risk, reorder point, and supplier lead-time analysis across warehouses and seasonal product lines.",
-    image: "images/project3.png",
-    tools: ["SQL", "Excel", "Power BI"],
-    insight: "Flagged 19 fast-moving items with high stockout exposure and recommended dynamic safety stock levels.",
+    title: "Executive Sales & Revenue Dashboard",
+    description: "Overall Favorable Position: Total actual spending ($6,840) came in $660 under the $7,500 budget, resulting in a +8.8% favorable variance overall.",
+    image: "powerbi dashboard.jpg",
+    tools: [ "PowerBi"],
+    insight: "Healthy Top-Line & Margin Growth: Headline performance shows $14.8M in Net Revenue (+12.4% vs. PY), a 42.5% Gross Margin (+1.8% vs. PY), and $12.2M in YTD Sales..",
     githubUrl: "https://github.com/your-username/retail-inventory-tracker",
     demoUrl: "https://github.com/your-username/retail-inventory-tracker"
   },
   {
     id: 4,
-    title: "Marketing Funnel & ROI Attribution",
-    description: "Multi-channel campaign performance analysis measuring CAC, conversion rates, and return on ad spend by source.",
-    image: "images/project4.png",
-    tools: ["Tableau", "SQL", "EDA"],
-    insight: "Reallocating 20% of low-intent ad spend to high-converting search terms lifted qualified leads by 18%.",
+    title: "Operations & Customer Support Analytics Dashboard",
+    description: "This Power BI Operations & Customer Support Analytics dashboard shows the Operations Overview tab (filtered to Last 30 Days, Support Tier: Tier 1, Category: Billing, and Assignee Group: Global), featuring four KPI cards (SLA Compliance, Avg Resolution Time, Total Tickets, and Open Tickets), a Stacked Bar Chart by Priority (Tickets by Priority & Status), a Tickets by Day & Hour heatmap, bottom navigation tabs (Operations Overview, Performance, Demographics), and a right-hand Filters pane.",
+    image: "powerbi dashboard2.jpg",
+    tools: ["PowerBi"],
+    insight: " Improved Speed & SLA Amid Higher Volume: Even as Total Tickets rose +8.5% to 24,850, SLA Compliance improved to 89.4% (+1.2% vs. last month), Avg Resolution Time dropped by 0.5 hrs to 4.2 Hours, and Open Tickets declined -3.2% to 1,240.",
     githubUrl: "https://github.com/your-username/marketing-funnel-roi",
     demoUrl: "https://public.tableau.com/views/your-dashboard"
   },
   {
     id: 5,
-    title: "Financial Expense & Budget Variance Model",
+    title: "Retail & E-Commerce Analytics Dashboard",
     description: "Automated monthly actual-vs-budget variance workbook with department breakdowns, rolling averages, and alerts.",
-    image: "images/project5.png",
-    tools: ["Excel", "Data Cleaning", "Data Visualization"],
+    image: "tableau dashboard.jpg",
+    tools: [ "Tableau"],
     insight: "Standardized raw cost-center exports with Power Query, cutting monthly report prep time from 6 hours to 25 minutes.",
     githubUrl: "https://github.com/your-username/budget-variance-model",
     demoUrl: "https://github.com/your-username/budget-variance-model"
   },
   {
     id: 6,
-    title: "SaaS Product Usage & Funnel Deep Dive",
+    title: "Supply Chain & Inventory Analytics Dashboard",
     description: "User event analysis mapping activation steps, feature adoption, and power-user behavior across customer tiers.",
-    image: "images/project6.png",
-    tools: ["Python", "SQL", "EDA"],
+    image: "tableau dashboard2.jpg",
+    tools: [ "Tableau"],
     insight: "Pinpointed a 38% drop-off between workspace setup and first team invite, highlighting a UX friction point.",
     githubUrl: "https://github.com/your-username/saas-product-funnel",
     demoUrl: "https://github.com/your-username/saas-product-funnel"
   },
-  {
-    id: 7,
-    title: "Healthcare / Operations KPI Executive View",
-    description: "Operational efficiency dashboard monitoring turnaround times, capacity utilization, and weekly SLA compliance.",
-    image: "images/project7.png",
-    tools: ["Power BI", "Tableau", "SQL"],
-    insight: "Peak weekday bottlenecks clustered between 10 AM and 1 PM, supporting targeted staffing shifts.",
-    githubUrl: "https://github.com/your-username/operations-kpi-dashboard",
-    demoUrl: "https://github.com/your-username/operations-kpi-dashboard"
-  }
+  
 ];
 
 // EDIT TYPING EFFECT ROLES HERE
