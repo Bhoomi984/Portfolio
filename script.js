@@ -10,8 +10,7 @@ const PROJECTS = [
 
     tools: ["Excel"],
     insight: "Steady Upward Momentum: Monthly revenue grew by ~40.5% from $210k in January to $295k in December, with only a minor dip in April (from $235k to $225k) before climbing consistently through the rest of the year.",
-    githubUrl: "https://github.com/your-username/ecommerce-sales-dashboard",
-    demoUrl: "https://app.powerbi.com/view?r=your-demo-link"
+    
   },
   {
     id: 2,
@@ -21,9 +20,7 @@ const PROJECTS = [
     image: "excel dashboard2.jpg",
     tools: ["Excel"],
     insight: "Overall Favorable Position: Total actual spending ($6,840) came in $660 under the $7,500 budget, resulting in a +8.8% favorable variance overall.",
-    githubUrl: "https://github.com/your-username/customer-churn-analysis",
-    demoUrl: "https://nbviewer.org/github/your-username/customer-churn-analysis/blob/main/churn.ipynb"
-  },
+ },
   {
     id: 3,
     title: "Executive Sales & Revenue Dashboard",
@@ -31,8 +28,7 @@ const PROJECTS = [
     image: "powerbi dashboard.jpg",
     tools: [ "PowerBi"],
     insight: "Healthy Top-Line & Margin Growth: Headline performance shows $14.8M in Net Revenue (+12.4% vs. PY), a 42.5% Gross Margin (+1.8% vs. PY), and $12.2M in YTD Sales..",
-    githubUrl: "https://github.com/your-username/retail-inventory-tracker",
-    demoUrl: "https://github.com/your-username/retail-inventory-tracker"
+    
   },
   {
     id: 4,
@@ -41,8 +37,8 @@ const PROJECTS = [
     image: "powerbi dashboard2.jpg",
     tools: ["PowerBi"],
     insight: " Improved Speed & SLA Amid Higher Volume: Even as Total Tickets rose +8.5% to 24,850, SLA Compliance improved to 89.4% (+1.2% vs. last month), Avg Resolution Time dropped by 0.5 hrs to 4.2 Hours, and Open Tickets declined -3.2% to 1,240.",
-    githubUrl: "https://github.com/your-username/marketing-funnel-roi",
-    demoUrl: "https://public.tableau.com/views/your-dashboard"
+   
+    
   },
   {
     id: 5,
@@ -51,8 +47,7 @@ const PROJECTS = [
     image: "tableau dashboard.jpg",
     tools: [ "Tableau"],
     insight: "Standardized raw cost-center exports with Power Query, cutting monthly report prep time from 6 hours to 25 minutes.",
-    githubUrl: "https://github.com/your-username/budget-variance-model",
-    demoUrl: "https://github.com/your-username/budget-variance-model"
+    
   },
   {
     id: 6,
@@ -61,8 +56,7 @@ const PROJECTS = [
     image: "tableau dashboard2.jpg",
     tools: [ "Tableau"],
     insight: "Pinpointed a 38% drop-off between workspace setup and first team invite, highlighting a UX friction point.",
-    githubUrl: "https://github.com/your-username/saas-product-funnel",
-    demoUrl: "https://github.com/your-username/saas-product-funnel"
+    
   },
   
 ];
